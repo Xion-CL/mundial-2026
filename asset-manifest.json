@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/mundial-2026/static/css/main.976357a4.css",
+    "main.js": "/mundial-2026/static/js/main.16ab5378.js",
+    "index.html": "/mundial-2026/index.html",
+    "main.976357a4.css.map": "/mundial-2026/static/css/main.976357a4.css.map",
+    "main.16ab5378.js.map": "/mundial-2026/static/js/main.16ab5378.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.976357a4.css",
+    "static/js/main.16ab5378.js"
+  ]
+}
